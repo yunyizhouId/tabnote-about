@@ -7,6 +7,13 @@
   <meta name="description" content="TabNoteは、小さなお店向けのつけ払い台帳・掛け売り管理Webアプリです。顧客ごとの残高、部分支払い、支払期限、未回収合計を管理できます。顧客10人まで無料、データはブラウザ内保存、JSONバックアップ対応。fiado、utang、khataにも対応する6言語仕様です。">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://yunyizhouid.github.io/tabnote-about/">
+  <link rel="alternate" hreflang="ja" href="https://yunyizhouid.github.io/tabnote-about/">
+  <link rel="alternate" hreflang="en" href="https://yunyizhouid.github.io/tabnote-about/en.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://yunyizhouid.github.io/tabnote-about/pt.html">
+  <link rel="alternate" hreflang="es" href="https://yunyizhouid.github.io/tabnote-about/es.html">
+  <link rel="alternate" hreflang="fil" href="https://yunyizhouid.github.io/tabnote-about/fil.html">
+  <link rel="alternate" hreflang="hi" href="https://yunyizhouid.github.io/tabnote-about/hi.html">
+  <link rel="alternate" hreflang="x-default" href="https://yunyizhouid.github.io/tabnote-about/en.html">
   <meta name="theme-color" content="#176b5b">
 
   <meta property="og:type" content="website">
@@ -536,11 +543,16 @@
       html { scroll-behavior: auto; }
       .button { transition: none; }
     }
+  
+    .lang-switch{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;padding:0 0 10px;font-size:.9rem;font-weight:700}
+    .lang-switch a{padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.72);text-decoration:none}
+    .lang-switch a[aria-current="page"]{color:#fff;background:var(--green);border-color:var(--green)}
   </style>
 <meta name="google-site-verification" content="7WA2ztMrWBAHjEQ1rrjCpa6QX32j1alZw2_nX6f-p18" />
 </head>
 <body>
   <header>
+    <div class="wrap"><nav class="lang-switch" aria-label="Language"><a href="./" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="en.html" hreflang="en" lang="en">English</a><a href="pt.html" hreflang="pt-BR" lang="pt-BR">Português</a><a href="es.html" hreflang="es" lang="es">Español</a><a href="fil.html" hreflang="fil" lang="fil">Filipino</a><a href="hi.html" hreflang="hi" lang="hi">हिन्दी</a></nav></div>
     <div class="wrap nav">
       <a class="brand" href="#top" aria-label="TabNote トップへ">
         <span class="brand-mark" aria-hidden="true">帳</span>
