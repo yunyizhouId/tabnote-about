@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TabNote｜つけ払い・掛け売りの残高を、紙の台帳みたいに管理</title>
+  <meta name="description" content="TabNoteは、小さなお店のつけ払い・掛け売り・未回収残高を管理するWebアプリです。顧客10人まで無料、データはブラウザ内保存、JSONでバックアップ可能。日本語・英語・ポルトガル語・スペイン語・タガログ語・ヒンディー語に対応。">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#176b5b">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TabNote">
+  <meta property="og:title" content="TabNote｜つけ払い台帳を、もう少し楽に">
+  <meta property="og:description" content="誰がいくら残しているか、支払期限はいつか。紙の台帳の手軽さはそのままに、残高と期限を見やすくする小さなお店向けWebアプリです。">
+  <meta property="og:url" content="https://yunyizhouid.github.io/tabnote/">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="TabNote｜つけ払い台帳を、もう少し楽に">
+  <meta name="twitter:description" content="顧客10人まで無料。顧客データはブラウザ内保存。つけ払い・掛け売りの残高、期限、支払い履歴を管理できます。">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "TabNote",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web browser",
+    "url": "https://yunyizhouid.github.io/tabnote/",
+    "description": "A small-shop credit ledger for tracking customer tabs, balances, due dates, and payments in the browser.",
+    "inLanguage": ["ja", "en", "pt-BR", "es", "tl", "hi"],
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Free",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Up to 10 customers"
+      },
+      {
+        "@type": "Offer",
+        "name": "TabNote Pro",
+        "price": "5",
+        "priceCurrency": "USD",
+        "description": "One-time purchase for unlimited customers and CSV export"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --ink: #18312c;
+      --muted: #5f716c;
+      --paper: #fffdf7;
+      --cream: #f5efe2;
+      --line: #ddd2bd;
+      --green: #176b5b;
+      --green-dark: #0f4f43;
+      --green-soft: #e3f0eb;
+      --amber: #b7791f;
+      --amber-soft: #fff3d6;
+      --white: #ffffff;
+      --shadow: 0 18px 45px rgba(24, 49, 44, .12);
+      --radius: 22px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 0%, rgba(23, 107, 91, .12), transparent 30rem),
+        linear-gradient(180deg, #fbf7ec 0%, var(--paper) 34rem);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+      line-height: 1.75;
+    }
+
+    a { color: var(--green-dark); }
+    a:focus-visible, summary:focus-visible {
+      outline: 3px solid rgba(183, 121, 31, .55);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    header {
+      padding: 22px 0;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--ink);
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: .01em;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      color: var(--white);
+      background: var(--green);
+      box-shadow: 0 8px 20px rgba(23, 107, 91, .25);
+      font-size: 1.15rem;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: .95rem;
+      font-weight: 650;
+    }
+
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { text-decoration: underline; }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 52px;
+      padding: 12px 22px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-weight: 800;
+      line-height: 1.35;
+      text-decoration: none;
+      transition: transform .16s ease, background .16s ease, border-color .16s ease;
+    }
+
+    .button:hover { transform: translateY(-1px); }
+    .button-primary {
+      color: var(--white);
+      background: var(--green);
+      box-shadow: 0 12px 28px rgba(23, 107, 91, .24);
+    }
+    .button-primary:hover { background: var(--green-dark); }
+    .button-secondary {
+      color: var(--green-dark);
+      background: rgba(255,255,255,.72);
+      border-color: var(--line);
+    }
+    .button-small {
+      min-height: 44px;
+      padding: 9px 18px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(320px, .92fr);
+      align-items: center;
+      gap: clamp(36px, 6vw, 76px);
+      padding: clamp(48px, 8vw, 96px) 0 clamp(58px, 8vw, 92px);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 18px;
+      padding: 6px 12px;
+      border: 1px solid #cfe0d8;
+      border-radius: 999px;
+      color: var(--green-dark);
+      background: rgba(255,255,255,.68);
+      font-size: .88rem;
+      font-weight: 750;
+    }
+
+    h1, h2, h3 { line-height: 1.35; }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.35rem, 6vw, 4.55rem);
+      letter-spacing: -.035em;
+    }
+
+    .lead {
+      max-width: 42rem;
+      margin: 24px 0 0;
+      color: #3f554f;
+      font-size: clamp(1.05rem, 2vw, 1.22rem);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-top: 32px;
+    }
+
+    .hero-note {
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: .94rem;
+    }
+
+    .ledger-card {
+      position: relative;
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background:
+        linear-gradient(90deg, rgba(183,121,31,.14) 1px, transparent 1px) 34px 0 / 1px 100% no-repeat,
+        repeating-linear-gradient(180deg, transparent 0 43px, rgba(23,107,91,.09) 43px 44px),
+        #fffef9;
+      box-shadow: var(--shadow);
+      transform: rotate(1.2deg);
+    }
+
+    .ledger-card::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border: 1px dashed rgba(183,121,31,.28);
+      border-radius: 20px;
+      pointer-events: none;
+    }
+
+    .ledger-head, .ledger-row, .ledger-total {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .ledger-head {
+      align-items: flex-start;
+      padding-bottom: 18px;
+      border-bottom: 2px solid var(--green-soft);
+    }
+
+    .ledger-head strong { font-size: 1.15rem; }
+    .ledger-head span, .ledger-row span { color: var(--muted); }
+    .badge {
+      flex: none;
+      padding: 4px 10px;
+      border-radius: 999px;
+      color: #7a5310 !important;
+      background: var(--amber-soft);
+      font-size: .82rem;
+      font-weight: 800;
+    }
+
+    .ledger-row {
+      align-items: center;
+      min-height: 64px;
+      border-bottom: 1px solid #eee5d2;
+    }
+
+    .ledger-row b { display: block; line-height: 1.45; }
+    .ledger-row small { color: var(--muted); }
+    .amount { font-variant-numeric: tabular-nums; font-weight: 850; white-space: nowrap; }
+    .due { color: #9a5b13 !important; font-weight: 750; }
+
+    .ledger-total {
+      align-items: center;
+      margin-top: 20px;
+      padding: 17px 18px;
+      border-radius: 16px;
+      background: var(--green-soft);
+    }
+    .ledger-total strong { font-size: 1.35rem; }
+
+    section { padding: clamp(58px, 8vw, 92px) 0; }
+    section.alt { background: rgba(245,239,226,.62); border-block: 1px solid #eadfc9; }
+
+    .section-head {
+      max-width: 760px;
+      margin-bottom: 36px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: clamp(1.85rem, 4vw, 2.8rem);
+      letter-spacing: -.025em;
+    }
+    .section-head p {
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .problem-grid, .feature-grid, .region-grid {
+      display: grid;
+      gap: 18px;
+    }
+    .problem-grid { grid-template-columns: repeat(3, 1fr); }
+    .feature-grid { grid-template-columns: repeat(3, 1fr); }
+    .region-grid { grid-template-columns: repeat(5, 1fr); }
+
+    .card {
+      padding: 25px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.82);
+    }
+    .card h3 { margin: 0 0 9px; font-size: 1.12rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .icon {
+      display: grid;
+      place-items: center;
+      width: 46px;
+      height: 46px;
+      margin-bottom: 17px;
+      border-radius: 15px;
+      background: var(--green-soft);
+      font-size: 1.35rem;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      counter-reset: step;
+    }
+    .step {
+      position: relative;
+      padding: 28px 25px 25px;
+      border-radius: var(--radius);
+      background: var(--white);
+      border: 1px solid var(--line);
+    }
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      display: grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      margin-bottom: 16px;
+      border-radius: 50%;
+      color: var(--white);
+      background: var(--green);
+      font-weight: 850;
+    }
+    .step h3 { margin: 0 0 8px; }
+    .step p { margin: 0; color: var(--muted); }
+
+    .region-card { text-align: center; }
+    .region-card .flag { display: block; margin-bottom: 8px; font-size: 1.8rem; }
+    .region-card strong, .region-card span { display: block; }
+    .region-card span { color: var(--muted); font-size: .92rem; }
+
+    .pricing {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+    .price-card {
+      display: flex;
+      flex-direction: column;
+      padding: clamp(27px, 4vw, 40px);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: var(--white);
+    }
+    .price-card.featured {
+      border-color: rgba(23,107,91,.45);
+      box-shadow: var(--shadow);
+    }
+    .price-card h3 { margin: 0; font-size: 1.35rem; }
+    .price {
+      margin: 18px 0 4px;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-weight: 900;
+      letter-spacing: -.04em;
+      line-height: 1.15;
+    }
+    .price small { color: var(--muted); font-size: 1rem; letter-spacing: 0; }
+    .price-card > p { color: var(--muted); }
+    .checklist {
+      display: grid;
+      gap: 10px;
+      margin: 20px 0 30px;
+      padding: 0;
+      list-style: none;
+    }
+    .checklist li { position: relative; padding-left: 30px; }
+    .checklist li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--green);
+      font-weight: 900;
+    }
+    .price-card .button { margin-top: auto; align-self: flex-start; }
+
+    .privacy-box {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, .72fr);
+      gap: clamp(28px, 5vw, 64px);
+      align-items: center;
+      padding: clamp(28px, 5vw, 52px);
+      border-radius: 30px;
+      color: #eef8f4;
+      background: linear-gradient(135deg, var(--green-dark), var(--green));
+      box-shadow: var(--shadow);
+    }
+    .privacy-box h2 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.65rem); }
+    .privacy-box p { color: #d7e9e1; }
+    .privacy-list {
+      display: grid;
+      gap: 13px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .privacy-list li {
+      padding: 16px 18px;
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 16px;
+      background: rgba(255,255,255,.09);
+    }
+    .privacy-list strong, .privacy-list span { display: block; }
+    .privacy-list span { color: #d7e9e1; font-size: .94rem; }
+
+    .faq {
+      display: grid;
+      gap: 12px;
+      max-width: 900px;
+    }
+    details {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--white);
+    }
+    summary {
+      cursor: pointer;
+      padding: 20px 23px;
+      font-weight: 800;
+      list-style-position: outside;
+    }
+    details p {
+      margin: 0;
+      padding: 0 23px 22px;
+      color: var(--muted);
+    }
+
+    .english {
+      padding: clamp(30px, 5vw, 52px);
+      border: 1px solid #cfe0d8;
+      border-radius: 30px;
+      background: var(--green-soft);
+    }
+    .english h2 { margin-top: 0; }
+    .english p { max-width: 850px; color: #405a53; }
+
+    .final-cta {
+      text-align: center;
+      padding-bottom: clamp(72px, 9vw, 112px);
+    }
+    .final-cta h2 {
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: clamp(2rem, 5vw, 3.4rem);
+      letter-spacing: -.03em;
+    }
+    .final-cta p {
+      max-width: 680px;
+      margin: 18px auto 30px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    footer {
+      padding: 34px 0 44px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .94rem;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; }
+
+    @media (max-width: 920px) {
+      .hero, .privacy-box { grid-template-columns: 1fr; }
+      .ledger-card { max-width: 620px; transform: none; }
+      .problem-grid, .feature-grid, .steps { grid-template-columns: 1fr 1fr; }
+      .region-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (max-width: 680px) {
+      .wrap { width: min(100% - 28px, 1120px); }
+      .nav-links a:not(.button) { display: none; }
+      .hero { padding-top: 38px; }
+      .problem-grid, .feature-grid, .steps, .pricing { grid-template-columns: 1fr; }
+      .region-grid { grid-template-columns: 1fr 1fr; }
+      .ledger-card { padding: 21px; }
+      .ledger-row { align-items: flex-start; padding: 13px 0; }
+      .hero-actions .button { width: 100%; }
+      .price-card .button { align-self: stretch; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .button { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="TabNote トップへ">
+        <span class="brand-mark" aria-hidden="true">帳</span>
+        <span>TabNote</span>
+      </a>
+      <nav class="nav-links" aria-label="ページ内メニュー">
+        <a href="#features">できること</a>
+        <a href="#pricing">料金</a>
+        <a href="#privacy">プライバシー</a>
+        <a href="#faq">FAQ</a>
+        <a class="button button-primary button-small" href="https://yunyizhouid.github.io/tabnote/">アプリを開く</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap hero">
+      <div>
+        <p class="eyebrow">小さなお店の、つけ払い台帳</p>
+        <h1>「あの人、<br>いくら残ってたっけ？」を<br>なくすために。</h1>
+        <p class="lead">
+          TabNoteは、つけ払い・掛け売りの残高、支払期限、支払い履歴を管理するWebアプリです。
+          紙の台帳の手軽さはそのままに、未回収の合計や期限が近い人を、ひと目で確認できます。
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://yunyizhouid.github.io/tabnote/">無料で使ってみる</a>
+          <a class="button button-secondary" href="#pricing">料金を見る</a>
+        </div>
+        <p class="hero-note">登録不要・顧客10人まで無料。顧客データは、お使いのブラウザ内に保存されます。</p>
+      </div>
+
+      <aside class="ledger-card" aria-label="TabNoteの台帳画面イメージ">
+        <div class="ledger-head">
+          <div>
+            <strong>つけ払い・顧客</strong><br>
+            <span>今日確認したい残高</span>
+          </div>
+          <span class="badge">期限が近い</span>
+        </div>
+        <div class="ledger-row">
+          <div><b>佐藤さん</b><small>食品・日用品</small></div>
+          <div class="amount">¥3,240<br><small class="due">明日まで</small></div>
+        </div>
+        <div class="ledger-row">
+          <div><b>田中さん</b><small>一部支払い済み</small></div>
+          <div class="amount">¥1,580<br><small>あと5日</small></div>
+        </div>
+        <div class="ledger-row">
+          <div><b>山田さん</b><small>上限に近づいています</small></div>
+          <div class="amount">¥8,900<br><small>あと12日</small></div>
+        </div>
+        <div class="ledger-total">
+          <span>未回収合計</span>
+          <strong>¥13,720</strong>
+        </div>
+      </aside>
+    </div>
+
+    <section class="alt" aria-labelledby="problems-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="problems-title">紙の台帳で、こんなことはありませんか？</h2>
+          <p>大きな会計システムは要らない。でも、残高だけは間違えたくない。TabNoteは、そのくらいの規模感で作っています。</p>
+        </div>
+        <div class="problem-grid">
+          <article class="card">
+            <div class="icon" aria-hidden="true">🧾</div>
+            <h3>合計を毎回計算している</h3>
+            <p>購入と支払いを記録すれば、顧客ごとの残高と未回収合計を自動で計算します。部分払いにも対応しています。</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">📅</div>
+            <h3>支払期限を忘れてしまう</h3>
+            <p>期限超過、今日が期限、連絡予定、上限に近い顧客を「今日やること」にまとめます。</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">🤝</div>
+            <h3>お客さんへ伝えにくい</h3>
+            <p>残高や履歴を明細文としてコピーできます。いつもの連絡手段に貼って送るだけです。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="features-title">台帳に必要なことだけ、揃えました</h2>
+          <p>決済代行や信用審査のような大げさな機能はありません。お店とお客さんの約束を、見失わないための道具です。</p>
+        </div>
+        <div class="feature-grid">
+          <article class="card">
+            <div class="icon" aria-hidden="true">👥</div>
+            <h3>顧客ごとの残高</h3>
+            <p>つけ購入、部分支払い、過払い、取引履歴を顧客ごとに確認できます。検索・並び替え・絞り込みにも対応しています。</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">⏰</div>
+            <h3>期限と上限の見える化</h3>
+            <p>支払期限と顧客ごとの上限額を設定できます。期限超過額や、上限に近づいた状態も分かります。</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">✉️</div>
+            <h3>明細文のコピー</h3>
+            <p>購入・支払い・残高を文章にまとめます。LINEやWhatsAppなど、普段使っている連絡手段へ貼り付けられます。</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">💾</div>
+            <h3>JSONでバックアップ</h3>
+            <p>顧客・取引・設定をJSONファイルへ書き出し、別のブラウザや端末へ読み込めます。改変検知用の署名も付きます。</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">🌏</div>
+            <h3>地域に合わせた表示</h3>
+            <p>言語、通貨、日付、現地の呼び方、よく使う金額や品目が地域ごとに切り替わります。</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">📊</div>
+            <h3>CSV書き出し</h3>
+            <p>有料版では取引履歴をCSVで書き出せます。表計算ソフトで集計したり、記録として残したりできます。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" aria-labelledby="steps-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="steps-title">使い方は、紙の台帳とほぼ同じです</h2>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <h3>お客さんを登録する</h3>
+            <p>名前を入れるだけでも始められます。必要なら支払期限や上限額も設定できます。</p>
+          </article>
+          <article class="step">
+            <h3>つけ購入と支払いを記録する</h3>
+            <p>金額と品目を入力します。支払いがあったら、その分を記録すれば残高が更新されます。</p>
+          </article>
+          <article class="step">
+            <h3>期限と残高を確認する</h3>
+            <p>未回収合計、期限が近い人、連絡予定の人をまとめて確認できます。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="regions-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="regions-title">国が変わっても、困りごとは似ています</h2>
+          <p>日本では「つけ払い」、ブラジルやスペイン語圏では「fiado」、フィリピンでは「utang」、インドでは「khata」。呼び方は違っても、常連さんとの信頼で成り立つ仕組みは同じです。</p>
+        </div>
+        <div class="region-grid">
+          <article class="card region-card">
+            <span class="flag" aria-hidden="true">🇯🇵</span>
+            <strong>日本</strong>
+            <span>日本語・JPY<br>つけ払い</span>
+          </article>
+          <article class="card region-card">
+            <span class="flag" aria-hidden="true">🇧🇷</span>
+            <strong>ブラジル</strong>
+            <span>ポルトガル語・BRL<br>fiado</span>
+          </article>
+          <article class="card region-card">
+            <span class="flag" aria-hidden="true">🌎</span>
+            <strong>スペイン語圏</strong>
+            <span>スペイン語<br>fiado</span>
+          </article>
+          <article class="card region-card">
+            <span class="flag" aria-hidden="true">🇵🇭</span>
+            <strong>フィリピン</strong>
+            <span>英語・タガログ語・PHP<br>utang</span>
+          </article>
+          <article class="card region-card">
+            <span class="flag" aria-hidden="true">🇮🇳</span>
+            <strong>インド</strong>
+            <span>英語・ヒンディー語・INR<br>khata</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="alt" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="pricing-title">料金は、シンプルに</h2>
+          <p>月額制ではありません。まずは無料で使ってみて、顧客が増えてきたら買い切りの有料版をどうぞ。</p>
+        </div>
+        <div class="pricing">
+          <article class="price-card">
+            <h3>無料版</h3>
+            <div class="price">¥0</div>
+            <p>小さく試したいお店に。</p>
+            <ul class="checklist">
+              <li>顧客10人まで</li>
+              <li>つけ購入・部分支払い・残高管理</li>
+              <li>支払期限・上限額・今日やること</li>
+              <li>明細文のコピー</li>
+              <li>JSONバックアップの書き出し・読み込み</li>
+              <li>6言語・地域別表示</li>
+            </ul>
+            <a class="button button-secondary" href="https://yunyizhouid.github.io/tabnote/">無料で始める</a>
+          </article>
+
+          <article class="price-card featured">
+            <h3>TabNote Pro</h3>
+            <div class="price">¥810 <small>／ 5 USD・買い切り</small></div>
+            <p>顧客が増えてきたお店に。月額はかかりません。</p>
+            <ul class="checklist">
+              <li>顧客数 無制限</li>
+              <li>CSV書き出し</li>
+              <li>無料版の全機能</li>
+              <li>ライセンスキーで解放</li>
+              <li>ブラウザのデータが消えても、同じキーで再解放可能</li>
+            </ul>
+            <a class="button button-primary" href="https://yunyizhouid.github.io/tabnote/">アプリで購入・有効化</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap">
+        <div class="privacy-box">
+          <div>
+            <h2 id="privacy-title">お客さんの情報は、<br>お店のブラウザの中に。</h2>
+            <p>
+              TabNote Web版では、顧客名や取引履歴を開発者のサーバーへ保存しません。
+              データはお使いのブラウザ内に保存されます。アカウント登録も不要です。
+            </p>
+            <p>
+              その代わり、ブラウザのデータを削除すると台帳も消えてしまいます。
+              大切な記録は、JSONバックアップを定期的に書き出して保管してください。
+            </p>
+            <p><a href="https://yunyizhouid.github.io/tabnote-privacy/" style="color:#fff;font-weight:800;">プライバシーポリシーを読む</a></p>
+          </div>
+          <ul class="privacy-list">
+            <li>
+              <strong>顧客データはブラウザ内保存</strong>
+              <span>開発者サーバーへ顧客・取引データを送信しません。</span>
+            </li>
+            <li>
+              <strong>JSONで持ち運べる</strong>
+              <span>書き出したファイルを読み込めば、別の環境でも続きを使えます。</span>
+            </li>
+            <li>
+              <strong>改変検知付き</strong>
+              <span>書き出しファイルには署名が付き、書き換えられたファイルは読み込み時に弾かれます。</span>
+            </li>
+            <li>
+              <strong>広告・解析SDKなし</strong>
+              <span>台帳の中身を広告や行動解析に使うことはありません。</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="faq-title">よくある質問</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>会員登録は必要ですか？</summary>
+            <p>必要ありません。Web版を開けば、そのまま使い始められます。有料版を購入した場合は、メールで届くライセンスキーをアプリに入力して解放します。</p>
+          </details>
+          <details>
+            <summary>顧客データはどこに保存されますか？</summary>
+            <p>お使いのブラウザ内に保存されます。開発者のサーバーには保存されません。ブラウザのサイトデータを削除すると消えるため、JSONバックアップの書き出しをおすすめします。</p>
+          </details>
+          <details>
+            <summary>別のスマホやパソコンでも使えますか？</summary>
+            <p>JSONファイルを書き出して、別のブラウザで読み込めばデータを移せます。ただし、複数端末で自動同期する機能はありません。同時に編集すると、どちらか一方の内容で上書きすることになります。</p>
+          </details>
+          <details>
+            <summary>無料版と有料版の違いは何ですか？</summary>
+            <p>無料版は顧客10人までで、JSONバックアップを含む基本機能を使えます。有料版は買い切り5 USD／810 JPYで、顧客数が無制限になり、CSV書き出しも使えます。</p>
+          </details>
+          <details>
+            <summary>支払いの取り立てや決済もしてくれますか？</summary>
+            <p>しません。TabNoteは台帳です。決済処理、自動送信、信用審査、回収代行は行いません。お客さんへの連絡は、明細文をコピーして普段の連絡手段で送る形です。</p>
+          </details>
+          <details>
+            <summary>対応している言語と地域を教えてください。</summary>
+            <p>日本語、英語、ポルトガル語、スペイン語、タガログ語、ヒンディー語の6言語に対応しています。地域プロファイルは日本、ブラジル、スペイン語圏中南米、フィリピン、インドを用意しています。</p>
+          </details>
+          <details>
+            <summary>exportしたファイルを書き換えたらどうなりますか？</summary>
+            <p>書き出しファイルには改変検知用の署名が付いています。中身を書き換えたファイルは、読み込み時に拒否され、既存データは変更されません。有料版ではサーバー署名も利用できます。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="english-title">
+      <div class="wrap">
+        <div class="english" lang="en">
+          <h2 id="english-title">TabNote in English</h2>
+          <p>
+            TabNote is a simple credit ledger for small shops that let regular customers pay later.
+            Track each customer’s balance, partial payments, due dates, credit limits, and payment history without a spreadsheet or a paper notebook.
+          </p>
+          <p>
+            The web version is free for up to 10 customers. A one-time purchase of 5 USD unlocks unlimited customers and CSV export.
+            Customer data stays in your browser, and signed JSON export/import lets you back up or move your ledger.
+            TabNote supports Japanese, English, Portuguese, Spanish, Tagalog, and Hindi, with regional settings for Japan, Brazil, Spanish-speaking Latin America, the Philippines, and India.
+          </p>
+          <p><a class="button button-primary" href="https://yunyizhouid.github.io/tabnote/">Open TabNote</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" aria-labelledby="cta-title">
+      <div class="wrap">
+        <h2 id="cta-title">まずは、常連さん10人分から。</h2>
+        <p>紙の台帳を全部移す必要はありません。よく使うお客さんから入れてみて、残高が見やすくなるか試してみてください。</p>
+        <a class="button button-primary" href="https://yunyizhouid.github.io/tabnote/">TabNoteを開く</a>
+        <p class="hero-note">登録不要・顧客10人まで無料</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>
+        <strong>TabNote</strong><br>
+        小さなお店のつけ払い台帳
+      </div>
+      <nav class="footer-links" aria-label="フッターメニュー">
+        <a href="https://yunyizhouid.github.io/tabnote/">Web版アプリ</a>
+        <a href="#pricing">料金</a>
+        <a href="#privacy">プライバシー</a>
+        <a href="https://yunyizhouid.github.io/tabnote-privacy/">プライバシーポリシー</a>
+        <a href="mailto:714433604@qq.com">サポート</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
