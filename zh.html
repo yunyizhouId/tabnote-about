@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>赊账记账应用 TabNote｜客户欠款、余额与还款期限管理</title>
+  <meta name="description" content="TabNote 是为小商店、杂货店准备的简单赊账记账应用。记录客户赊账（挂账）、欠款余额、部分还款和还款期限。10 位客户以内免费，数据保存在您的浏览器中，支持带签名的 JSON 备份。">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://yunyizhouid.github.io/tabnote-about/zh.html">
+  <link rel="alternate" hreflang="ja" href="https://yunyizhouid.github.io/tabnote-about/">
+  <link rel="alternate" hreflang="en" href="https://yunyizhouid.github.io/tabnote-about/zh.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://yunyizhouid.github.io/tabnote-about/pt.html">
+  <link rel="alternate" hreflang="es" href="https://yunyizhouid.github.io/tabnote-about/es.html">
+  <link rel="alternate" hreflang="fil" href="https://yunyizhouid.github.io/tabnote-about/fil.html">
+  <link rel="alternate" hreflang="hi" href="https://yunyizhouid.github.io/tabnote-about/hi.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://yunyizhouid.github.io/tabnote-about/zh.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://yunyizhouid.github.io/tabnote-about/zh-tw.html">
+  <link rel="alternate" hreflang="x-default" href="https://yunyizhouid.github.io/tabnote-about/zh.html">
+  <meta name="theme-color" content="#176b5b">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TabNote">
+  <meta property="og:title" content="TabNote｜让赊账本清清楚楚">
+  <meta property="og:description" content="TabNote 是为小商店、杂货店准备的简单赊账记账应用。记录客户赊账（挂账）、欠款余额、部分还款和还款期限。10 位客户以内免费，数据保存在您的浏览器中，支持带签名的 JSON 备份。">
+  <meta property="og:url" content="https://yunyizhouid.github.io/tabnote-about/zh.html">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="TabNote｜让赊账本清清楚楚">
+  <meta name="twitter:description" content="TabNote 是为小商店、杂货店准备的简单赊账记账应用。记录客户赊账（挂账）、欠款余额、部分还款和还款期限。10 位客户以内免费，数据保存在您的浏览器中，支持带签名的 JSON 备份。">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "TabNote", "alternateName": ["赊账记账本 – 客户欠款台账"], "applicationCategory": "BusinessApplication", "operatingSystem": "Web browser", "url": "https://yunyizhouid.github.io/tabnote/", "mainEntityOfPage": "https://yunyizhouid.github.io/tabnote-about/zh.html", "description": "TabNote 是为小商店、杂货店准备的简单赊账记账应用。记录客户赊账（挂账）、欠款余额、部分还款和还款期限。10 位客户以内免费，数据保存在您的浏览器中，支持带签名的 JSON 备份。", "inLanguage": ["zh-Hans"], "offers": [{"@type": "Offer", "name": "免费版", "price": "0", "priceCurrency": "USD", "description": "10 位客户以内"}, {"@type": "Offer", "name": "TabNote Pro", "price": "5", "priceCurrency": "USD", "description": "一次买断，客户不限量并可导出 CSV"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "需要注册账号吗？", "acceptedAnswer": {"@type": "Answer", "text": "不需要。打开网页版就能直接使用。购买付费版后，输入邮件里收到的许可证密钥即可解锁。"}}, {"@type": "Question", "name": "客户数据保存在哪里？", "acceptedAnswer": {"@type": "Answer", "text": "保存在您的浏览器中，不会存到开发者的服务器上。清除网站数据会一并删掉，建议定期导出 JSON 备份。"}}, {"@type": "Question", "name": "可以在另一部手机或电脑上使用吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。导出 JSON 文件，再在另一个浏览器里导入即可。没有自动同步功能，请避免在两处同时编辑。"}}, {"@type": "Question", "name": "免费版和 Pro 版有什么区别？", "acceptedAnswer": {"@type": "Answer", "text": "免费版可管理 10 位客户，包含 JSON 备份等核心功能。Pro 版一次买断 5 美元，客户不限量，并可导出 CSV。"}}, {"@type": "Question", "name": "TabNote 会帮我收款催账吗？", "acceptedAnswer": {"@type": "Answer", "text": "不会。TabNote 只是记账本，不处理付款、不自动发消息、不做信用审核、也不代为催收。您可以复制对账单，通过平时用的方式发给客户。"}}, {"@type": "Question", "name": "支持哪些语言和地区？", "acceptedAnswer": {"@type": "Answer", "text": "应用界面支持日语、英语、葡萄牙语、西班牙语、他加禄语和印地语，并有日本、巴西、西班牙语拉丁美洲、菲律宾和印度等地区设置。本介绍页另有简体中文和繁体中文版。"}}, {"@type": "Question", "name": "如果修改了导出的文件会怎样？", "acceptedAnswer": {"@type": "Answer", "text": "导出的文件带有防篡改签名。被修改过的文件在导入时会被拒绝，现有数据不会被改动。Pro 版导出还可使用服务器签名。"}}]}</script>
+  <style>
+    :root {
+      --ink: #18312c;
+      --muted: #5f716c;
+      --paper: #fffdf7;
+      --cream: #f5efe2;
+      --line: #ddd2bd;
+      --green: #176b5b;
+      --green-dark: #0f4f43;
+      --green-soft: #e3f0eb;
+      --amber: #b7791f;
+      --amber-soft: #fff3d6;
+      --white: #ffffff;
+      --shadow: 0 18px 45px rgba(24, 49, 44, .12);
+      --radius: 22px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 0%, rgba(23, 107, 91, .12), transparent 30rem),
+        linear-gradient(180deg, #fbf7ec 0%, var(--paper) 34rem);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      line-height: 1.75;
+    }
+
+    a { color: var(--green-dark); }
+    a:focus-visible, summary:focus-visible {
+      outline: 3px solid rgba(183, 121, 31, .55);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    header {
+      padding: 22px 0;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--ink);
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: .01em;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      color: var(--white);
+      background: var(--green);
+      box-shadow: 0 8px 20px rgba(23, 107, 91, .25);
+      font-size: 1.15rem;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: .95rem;
+      font-weight: 650;
+    }
+
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { text-decoration: underline; }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 52px;
+      padding: 12px 22px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-weight: 800;
+      line-height: 1.35;
+      text-decoration: none;
+      transition: transform .16s ease, background .16s ease, border-color .16s ease;
+    }
+
+    .button:hover { transform: translateY(-1px); }
+    .button-primary {
+      color: var(--white);
+      background: var(--green);
+      box-shadow: 0 12px 28px rgba(23, 107, 91, .24);
+    }
+    .button-primary:hover { background: var(--green-dark); }
+    .button-secondary {
+      color: var(--green-dark);
+      background: rgba(255,255,255,.72);
+      border-color: var(--line);
+    }
+    .button-small {
+      min-height: 44px;
+      padding: 9px 18px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(320px, .92fr);
+      align-items: center;
+      gap: clamp(36px, 6vw, 76px);
+      padding: clamp(48px, 8vw, 96px) 0 clamp(58px, 8vw, 92px);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 18px;
+      padding: 6px 12px;
+      border: 1px solid #cfe0d8;
+      border-radius: 999px;
+      color: var(--green-dark);
+      background: rgba(255,255,255,.68);
+      font-size: .88rem;
+      font-weight: 750;
+    }
+
+    h1, h2, h3 { line-height: 1.35; }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.35rem, 6vw, 4.55rem);
+      letter-spacing: -.035em;
+    }
+
+    .lead {
+      max-width: 42rem;
+      margin: 24px 0 0;
+      color: #3f554f;
+      font-size: clamp(1.05rem, 2vw, 1.22rem);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-top: 32px;
+    }
+
+    .hero-note {
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: .94rem;
+    }
+
+    .ledger-card {
+      position: relative;
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background:
+        linear-gradient(90deg, rgba(183,121,31,.14) 1px, transparent 1px) 34px 0 / 1px 100% no-repeat,
+        repeating-linear-gradient(180deg, transparent 0 43px, rgba(23,107,91,.09) 43px 44px),
+        #fffef9;
+      box-shadow: var(--shadow);
+      transform: rotate(1.2deg);
+    }
+
+    .ledger-card::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border: 1px dashed rgba(183,121,31,.28);
+      border-radius: 20px;
+      pointer-events: none;
+    }
+
+    .ledger-head, .ledger-row, .ledger-total {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .ledger-head {
+      align-items: flex-start;
+      padding-bottom: 18px;
+      border-bottom: 2px solid var(--green-soft);
+    }
+
+    .ledger-head strong { font-size: 1.15rem; }
+    .ledger-head span, .ledger-row span { color: var(--muted); }
+    .badge {
+      flex: none;
+      padding: 4px 10px;
+      border-radius: 999px;
+      color: #7a5310 !important;
+      background: var(--amber-soft);
+      font-size: .82rem;
+      font-weight: 800;
+    }
+
+    .ledger-row {
+      align-items: center;
+      min-height: 64px;
+      border-bottom: 1px solid #eee5d2;
+    }
+
+    .ledger-row b { display: block; line-height: 1.45; }
+    .ledger-row small { color: var(--muted); }
+    .amount { font-variant-numeric: tabular-nums; font-weight: 850; white-space: nowrap; }
+    .due { color: #9a5b13 !important; font-weight: 750; }
+
+    .ledger-total {
+      align-items: center;
+      margin-top: 20px;
+      padding: 17px 18px;
+      border-radius: 16px;
+      background: var(--green-soft);
+    }
+    .ledger-total strong { font-size: 1.35rem; }
+
+    section { padding: clamp(58px, 8vw, 92px) 0; }
+    section.alt { background: rgba(245,239,226,.62); border-block: 1px solid #eadfc9; }
+
+    .section-head {
+      max-width: 760px;
+      margin-bottom: 36px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: clamp(1.85rem, 4vw, 2.8rem);
+      letter-spacing: -.025em;
+    }
+    .section-head p {
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .problem-grid, .feature-grid, .region-grid {
+      display: grid;
+      gap: 18px;
+    }
+    .problem-grid { grid-template-columns: repeat(3, 1fr); }
+    .feature-grid { grid-template-columns: repeat(3, 1fr); }
+    .region-grid { grid-template-columns: repeat(5, 1fr); }
+
+    .card {
+      padding: 25px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.82);
+    }
+    .card h3 { margin: 0 0 9px; font-size: 1.12rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .icon {
+      display: grid;
+      place-items: center;
+      width: 46px;
+      height: 46px;
+      margin-bottom: 17px;
+      border-radius: 15px;
+      background: var(--green-soft);
+      font-size: 1.35rem;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      counter-reset: step;
+    }
+    .step {
+      position: relative;
+      padding: 28px 25px 25px;
+      border-radius: var(--radius);
+      background: var(--white);
+      border: 1px solid var(--line);
+    }
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      display: grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      margin-bottom: 16px;
+      border-radius: 50%;
+      color: var(--white);
+      background: var(--green);
+      font-weight: 850;
+    }
+    .step h3 { margin: 0 0 8px; }
+    .step p { margin: 0; color: var(--muted); }
+
+    .region-card { text-align: center; }
+    .region-card .flag { display: block; margin-bottom: 8px; font-size: 1.8rem; }
+    .region-card strong, .region-card span { display: block; }
+    .region-card span { color: var(--muted); font-size: .92rem; }
+
+    .pricing {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+    .price-card {
+      display: flex;
+      flex-direction: column;
+      padding: clamp(27px, 4vw, 40px);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: var(--white);
+    }
+    .price-card.featured {
+      border-color: rgba(23,107,91,.45);
+      box-shadow: var(--shadow);
+    }
+    .price-card h3 { margin: 0; font-size: 1.35rem; }
+    .price {
+      margin: 18px 0 4px;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-weight: 900;
+      letter-spacing: -.04em;
+      line-height: 1.15;
+    }
+    .price small { color: var(--muted); font-size: 1rem; letter-spacing: 0; }
+    .price-card > p { color: var(--muted); }
+    .checklist {
+      display: grid;
+      gap: 10px;
+      margin: 20px 0 30px;
+      padding: 0;
+      list-style: none;
+    }
+    .checklist li { position: relative; padding-left: 30px; }
+    .checklist li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--green);
+      font-weight: 900;
+    }
+    .price-card .button { margin-top: auto; align-self: flex-start; }
+
+    .privacy-box {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, .72fr);
+      gap: clamp(28px, 5vw, 64px);
+      align-items: center;
+      padding: clamp(28px, 5vw, 52px);
+      border-radius: 30px;
+      color: #eef8f4;
+      background: linear-gradient(135deg, var(--green-dark), var(--green));
+      box-shadow: var(--shadow);
+    }
+    .privacy-box h2 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.65rem); }
+    .privacy-box p { color: #d7e9e1; }
+    .privacy-list {
+      display: grid;
+      gap: 13px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .privacy-list li {
+      padding: 16px 18px;
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 16px;
+      background: rgba(255,255,255,.09);
+    }
+    .privacy-list strong, .privacy-list span { display: block; }
+    .privacy-list span { color: #d7e9e1; font-size: .94rem; }
+
+    .faq {
+      display: grid;
+      gap: 12px;
+      max-width: 900px;
+    }
+    details {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--white);
+    }
+    summary {
+      cursor: pointer;
+      padding: 20px 23px;
+      font-weight: 800;
+      list-style-position: outside;
+    }
+    details p {
+      margin: 0;
+      padding: 0 23px 22px;
+      color: var(--muted);
+    }
+
+    .english {
+      padding: clamp(30px, 5vw, 52px);
+      border: 1px solid #cfe0d8;
+      border-radius: 30px;
+      background: var(--green-soft);
+    }
+    .english h2 { margin-top: 0; }
+    .english p { max-width: 850px; color: #405a53; }
+
+    .final-cta {
+      text-align: center;
+      padding-bottom: clamp(72px, 9vw, 112px);
+    }
+    .final-cta h2 {
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: clamp(2rem, 5vw, 3.4rem);
+      letter-spacing: -.03em;
+    }
+    .final-cta p {
+      max-width: 680px;
+      margin: 18px auto 30px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    footer {
+      padding: 34px 0 44px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .94rem;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; }
+
+    @media (max-width: 920px) {
+      .hero, .privacy-box { grid-template-columns: 1fr; }
+      .ledger-card { max-width: 620px; transform: none; }
+      .problem-grid, .feature-grid, .steps { grid-template-columns: 1fr 1fr; }
+      .region-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (max-width: 680px) {
+      .wrap { width: min(100% - 28px, 1120px); }
+      .nav-links a:not(.button) { display: none; }
+      .hero { padding-top: 38px; }
+      .problem-grid, .feature-grid, .steps, .pricing { grid-template-columns: 1fr; }
+      .region-grid { grid-template-columns: 1fr 1fr; }
+      .ledger-card { padding: 21px; }
+      .ledger-row { align-items: flex-start; padding: 13px 0; }
+      .hero-actions .button { width: 100%; }
+      .price-card .button { align-self: stretch; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .button { transition: none; }
+    }
+  
+
+    .download-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .download-card{display:flex;flex-direction:column}
+    .download-card p{margin-bottom:20px}
+    .download-card .button{margin-top:auto;align-self:flex-start}
+    .download-note{margin:22px 0 0;color:var(--muted);font-size:.95rem}
+    @media (max-width:920px){.download-grid{grid-template-columns:1fr}}
+
+    .lang-switch{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;padding:0 0 10px;font-size:.9rem;font-weight:700}
+    .lang-switch a{padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.72);text-decoration:none}
+    .lang-switch a[aria-current="page"]{color:#fff;background:var(--green);border-color:var(--green)}
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav class="lang-switch" aria-label="语言"><a href="./" hreflang="ja" lang="ja">日本語</a><a href="en.html" hreflang="en" lang="en">English</a><a href="pt.html" hreflang="pt-BR" lang="pt-BR">Português</a><a href="es.html" hreflang="es" lang="es">Español</a><a href="fil.html" hreflang="fil" lang="fil">Filipino</a><a href="hi.html" hreflang="hi" lang="hi">हिन्दी</a><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a><a href="zh-tw.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav>
+      <div class="nav">
+        <a class="brand" href="zh.html" aria-label="TabNote 首页"><span class="brand-mark" aria-hidden="true">帳</span><span>TabNote</span></a>
+        <nav class="nav-links" aria-label="菜单">
+          <a href="#features">功能</a>
+          <a href="#pricing">价格</a>
+          <a href="#privacy">隐私</a>
+          <a href="#faq">常见问题</a>
+          <a class="button button-primary button-small" href="https://yunyizhouid.github.io/tabnote/">打开应用</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="top">
+    <div class="wrap hero">
+      <div>
+        <p class="eyebrow">为小商店准备的赊账记账本</p>
+        <h1>“这位顾客<br>还欠<br>多少钱？”</h1>
+        <p class="lead">TabNote 帮您记录客户赊账、欠款余额、还款期限和还款记录——就像纸质赊账本一样顺手，但总额和临近的到期日一眼就能看清。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://yunyizhouid.github.io/tabnote/">免费试用</a>
+          <a class="button button-secondary" href="#pricing">查看价格</a>
+        </div>
+        <p class="hero-note">无需注册 · 10 位客户以内免费 · 客户数据保存在您的浏览器中</p>
+      </div>
+      <aside class="ledger-card" aria-label="TabNote 账本示意图">
+        <div class="ledger-head"><div><strong>客户与赊账</strong><br><span>今天要确认的欠款</span></div><span class="badge">即将到期</span></div>
+        <div class="ledger-row"><div><b>王小明</b><small>日用品</small></div><div class="amount">¥3,240<br><small class="due">明天到期</small></div></div><div class="ledger-row"><div><b>李华</b><small>已部分还款</small></div><div class="amount">¥1,580<br><small class="due">还剩 5 天</small></div></div><div class="ledger-row"><div><b>张敏</b><small>接近赊账上限</small></div><div class="amount">¥8,900<br><small class="due">还剩 12 天</small></div></div>
+        <div class="ledger-total"><span>未收总额</span><strong>¥13,720</strong></div>
+      </aside>
+    </div>
+    <section id="download" aria-labelledby="download-title"><div class="wrap">
+      <div class="section-head"><h2 id="download-title">下载 TabNote，在您的设备上使用</h2><p>TabNote 不只是网页应用，也可以在 Android、Windows 和 Mac 上使用。每个版本都是 10 位客户以内免费。输入在 Polar 购买的许可证密钥，即可解锁客户不限量和 CSV 导出。账本数据保存在您自己的设备上。</p></div>
+      <div class="download-grid"><article class="card download-card"><div class="icon" aria-hidden="true">📱</div><h3>Android (APK)</h3><p>安装到手机或平板上使用。如果 Android 询问是否允许安装应用商店以外的应用，请允许后继续。</p><a class="button button-primary" href="https://github.com/yunyizhouId/tabnote-about/releases/download/v1.0.0/TabNote-Android.apk">下载</a></article><article class="card download-card"><div class="icon" aria-hidden="true">🪟</div><h3>Windows (ZIP)</h3><p>解压文件后启动应用。如果出现 SmartScreen 警告，请依次选择“更多信息”→“仍要运行”。</p><a class="button button-primary" href="https://github.com/yunyizhouId/tabnote-about/releases/download/v1.0.0/TabNote-Windows.zip">下载</a></article><article class="card download-card"><div class="icon" aria-hidden="true">🍎</div><h3>Mac (ZIP)</h3><p>解压文件后，右键点击（或按住 Control 点击）应用，选择“打开”。</p><a class="button button-primary" href="https://github.com/yunyizhouId/tabnote-about/releases/download/v1.0.0/TabNote-macOS.zip">下载</a></article></div>
+      <p class="download-note">免费与付费的范围和网页版相同。用 JSON 备份可以在网页版和各设备版之间搬运账本。</p>
+    </div></section>
+
+<section id="features" aria-labelledby="features-title"><div class="wrap">
+      <div class="section-head"><h2 id="features-title">赊账本真正需要的功能</h2><p>不做支付处理，不做信用审核，也没有什么花哨的东西。只是让小店和熟客之间的约定不再被遗忘。</p></div>
+      <div class="feature-grid"><article class="card"><div class="icon" aria-hidden="true">👥</div><h3>每位客户的欠款余额</h3><p>每位客户的赊账购买、部分还款、多付金额和完整记录一目了然，支持搜索和排序。</p></article><article class="card"><div class="icon" aria-hidden="true">⏰</div><h3>还款期限与赊账上限</h3><p>为每位客户设置还款期限和赊账上限，逾期金额、谁快到上限了，都能看清。</p></article><article class="card"><div class="icon" aria-hidden="true">✉️</div><h3>复制对账单</h3><p>把购买、还款和余额整理成一小段文字，可以粘贴到微信或任何聊天应用里发给客户。</p></article><article class="card"><div class="icon" aria-hidden="true">💾</div><h3>JSON 备份</h3><p>把客户、交易和设置导出为 JSON 文件，可在其他地方导入。导出文件带有防篡改签名。</p></article><article class="card"><div class="icon" aria-hidden="true">🌏</div><h3>地区设置</h3><p>语言、货币、日期格式、当地说法和快捷金额会随地区切换——比如 fiado、utang、khata 等。</p></article><article class="card"><div class="icon" aria-hidden="true">📊</div><h3>CSV 导出</h3><p>付费版可把交易记录导出为 CSV，方便用电子表格整理和留档。</p></article></div>
+    </div></section>
+    <section id="pricing" class="alt" aria-labelledby="pricing-title"><div class="wrap">
+      <div class="section-head"><h2 id="pricing-title">价格简单明了</h2><p>没有订阅费。先免费开始，客户变多了，再一次买断解锁全部功能。</p></div>
+      <div class="pricing">
+        <article class="price-card"><h3>免费版</h3><div class="price">$0</div><p>适合先拿几位熟客试一试。</p><ul class="checklist"><li>10 位客户以内</li><li>赊账购买、部分还款、欠款余额</li><li>还款期限、赊账上限和“今日待办”</li><li>可复制的对账单</li><li>JSON 导出 / 导入</li><li>6 种界面语言、地区设置</li></ul><a class="button button-secondary" href="https://yunyizhouid.github.io/tabnote/">免费开始</a></article>
+        <article class="price-card featured"><h3>TabNote Pro</h3><div class="price">$5 <small>一次买断</small></div><p>适合熟客较多的小店。没有月费。</p><ul class="checklist"><li>客户不限量</li><li>CSV 导出</li><li>包含免费版全部功能</li><li>用许可证密钥解锁</li><li>浏览器数据被清除后，可用同一密钥重新解锁</li></ul><a class="button button-primary" href="https://yunyizhouid.github.io/tabnote/">打开应用购买 / 解锁</a></article>
+      </div>
+    </div></section>
+    
+    <section id="privacy" aria-labelledby="privacy-title"><div class="wrap">
+      <div class="privacy-box">
+        <div><h2 id="privacy-title">客户数据保存在<br>您的浏览器中。</h2><p>TabNote 网页版不会把客户姓名或交易记录存到开发者的服务器上。账本就在您的浏览器里，也不需要账号。</p><p>这也意味着清除浏览器数据会把账本一起清掉——所以请不时导出 JSON 备份，放在安全的地方。</p><p><a href="https://yunyizhouid.github.io/tabnote-privacy/" style="color:#fff;font-weight:800;">查看隐私政策</a></p></div>
+        <ul class="privacy-list"><li><strong>保存在浏览器中</strong><span>客户和交易数据不会发送到开发者的服务器。</span></li><li><strong>可搬运的 JSON</strong><span>导入导出的文件，就能在另一个浏览器或设备上继续使用。</span></li><li><strong>防篡改检测</strong><span>导出文件带有签名；被修改过的文件在导入时会被拒绝。</span></li><li><strong>无广告与分析 SDK</strong><span>您的账本绝不会被用于广告或行为追踪。</span></li></ul>
+      </div>
+    </div></section>
+    <section id="faq" aria-labelledby="faq-title"><div class="wrap">
+      <div class="section-head"><h2 id="faq-title">常见问题</h2></div>
+      <div class="faq"><details><summary>需要注册账号吗？</summary><p>不需要。打开网页版就能直接使用。购买付费版后，输入邮件里收到的许可证密钥即可解锁。</p></details><details><summary>客户数据保存在哪里？</summary><p>保存在您的浏览器中，不会存到开发者的服务器上。清除网站数据会一并删掉，建议定期导出 JSON 备份。</p></details><details><summary>可以在另一部手机或电脑上使用吗？</summary><p>可以。导出 JSON 文件，再在另一个浏览器里导入即可。没有自动同步功能，请避免在两处同时编辑。</p></details><details><summary>免费版和 Pro 版有什么区别？</summary><p>免费版可管理 10 位客户，包含 JSON 备份等核心功能。Pro 版一次买断 5 美元，客户不限量，并可导出 CSV。</p></details><details><summary>TabNote 会帮我收款催账吗？</summary><p>不会。TabNote 只是记账本，不处理付款、不自动发消息、不做信用审核、也不代为催收。您可以复制对账单，通过平时用的方式发给客户。</p></details><details><summary>支持哪些语言和地区？</summary><p>应用界面支持日语、英语、葡萄牙语、西班牙语、他加禄语和印地语，并有日本、巴西、西班牙语拉丁美洲、菲律宾和印度等地区设置。本介绍页另有简体中文和繁体中文版。</p></details><details><summary>如果修改了导出的文件会怎样？</summary><p>导出的文件带有防篡改签名。被修改过的文件在导入时会被拒绝，现有数据不会被改动。Pro 版导出还可使用服务器签名。</p></details><details><summary>可以在另一个浏览器或设备上使用付费功能吗？</summary><p>可以。购买后，许可证密钥会通过邮件发给您。在应用里输入密钥即可解锁付费功能，无需注册账号。换到另一个浏览器、电脑或手机时，再输入同一密钥即可解锁，不需要重复购买。密钥只在购买邮件里，请妥善保存那封邮件。</p></details></div>
+    </div></section>
+    <section class="final-cta" aria-labelledby="cta-title"><div class="wrap">
+      <h2 id="cta-title">先从最常来的十位熟客开始。</h2><p>不用一次把整个纸质账本都搬过来。先添加最常见的几位客户，看看欠款余额是不是更好跟进了。</p>
+      <a class="button button-primary" href="https://yunyizhouid.github.io/tabnote/">打开 TabNote</a>
+      <p class="hero-note">无需注册 · 10 位客户以内免费 · 客户数据保存在您的浏览器中</p>
+    </div></section>
+  </main>
+  <footer><div class="wrap footer-inner">
+    <div><strong>TabNote</strong><br>为小商店准备的赊账记账本</div>
+    <nav class="footer-links" aria-label="页脚">
+      <a href="https://yunyizhouid.github.io/tabnote/">打开应用</a><a href="#pricing">价格</a><a href="#privacy">隐私</a>
+      <a href="https://yunyizhouid.github.io/tabnote-privacy/">查看隐私政策</a>
+      <a href="mailto:714433604@qq.com">支持</a>
+    </nav>
+  </div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3996ce72ede546d1a1fdc03b3f7058df"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>
