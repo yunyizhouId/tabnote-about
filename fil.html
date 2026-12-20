@@ -501,6 +501,14 @@
       .button { transition: none; }
     }
   
+
+    .download-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .download-card{display:flex;flex-direction:column}
+    .download-card p{margin-bottom:20px}
+    .download-card .button{margin-top:auto;align-self:flex-start}
+    .download-note{margin:22px 0 0;color:var(--muted);font-size:.95rem}
+    @media (max-width:920px){.download-grid{grid-template-columns:1fr}}
+
     .lang-switch{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;padding:0 0 10px;font-size:.9rem;font-weight:700}
     .lang-switch a{padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.72);text-decoration:none}
     .lang-switch a[aria-current="page"]{color:#fff;background:var(--green);border-color:var(--green)}
@@ -551,6 +559,11 @@
         <article class="price-card featured"><h3>TabNote Pro</h3><div class="price">$5 <small>isang bayad lang</small></div><p>Para sa tindahang maraming suki. Walang buwanang bayad.</p><ul class="checklist"><li>Walang limit na customer</li><li>CSV export</li><li>Lahat ng nasa Libre</li><li>I-unlock gamit ang license key</li><li>I-reactivate gamit ang parehong key kung mabura ang browser data</li></ul><a class="button button-primary" href="https://yunyizhouid.github.io/tabnote/">Buksan ang app para bumili / mag-activate</a></article>
       </div>
     </div></section>
+    <section id="download" aria-labelledby="download-title"><div class="wrap">
+      <div class="section-head"><h2 id="download-title">I-download ang TabNote sa iyong device</h2><p>Hindi lang web app ang TabNote — magagamit mo rin ito sa Android, Windows, at Mac. Libre ang bawat bersyon para sa hanggang 10 customer. Ilagay ang license key na binili mo sa Polar para ma-unlock ang walang limitasyong customer at CSV export. Naka-save ang datos ng iyong kwaderno sa sarili mong device.</p></div>
+      <div class="download-grid"><article class="card download-card"><div class="icon" aria-hidden="true">📱</div><h3>Android (APK)</h3><p>I-install ito sa iyong phone o tablet. Kung humingi ang Android ng permiso para mag-install ng app mula sa labas ng store, payagan ito para makapagpatuloy.</p><a class="button button-primary" href="https://github.com/yunyizhouId/tabnote-about/releases/download/v1.0.0/TabNote-Android.apk">I-download</a></article><article class="card download-card"><div class="icon" aria-hidden="true">🪟</div><h3>Windows (ZIP)</h3><p>I-unzip ang file at buksan ang app. Kung may lumabas na SmartScreen warning, piliin ang “More info”, pagkatapos ay “Run anyway”.</p><a class="button button-primary" href="https://github.com/yunyizhouId/tabnote-about/releases/download/v1.0.0/TabNote-Windows.zip">I-download</a></article><article class="card download-card"><div class="icon" aria-hidden="true">🍎</div><h3>Mac (ZIP)</h3><p>I-unzip ang file, pagkatapos ay i-right-click (o Control-click) ang app at piliin ang “Open”.</p><a class="button button-primary" href="https://github.com/yunyizhouId/tabnote-about/releases/download/v1.0.0/TabNote-macOS.zip">I-download</a></article></div>
+      <p class="download-note">Pareho ang limitasyon ng libre at bayad na bersyon sa web version. Gamitin ang JSON backup para ilipat ang iyong kwaderno sa pagitan ng web version at ng iyong mga device.</p>
+    </div></section>
     <section id="privacy" aria-labelledby="privacy-title"><div class="wrap">
       <div class="privacy-box">
         <div><h2 id="privacy-title">Nasa browser mo lang<br>ang data ng mga suki.</h2><p>Hindi iniimbak ng TabNote Web ang pangalan ng mga customer o history ng transaksyon sa server ng developer. Nasa browser mo ang kwaderno, at hindi kailangan ng account.</p><p>Ibig sabihin din nito, kapag binura ang browser data, mabubura ang kwaderno — kaya mag-export ng JSON backup paminsan-minsan at itago ito nang ligtas.</p><p><a href="https://yunyizhouid.github.io/tabnote-privacy/" style="color:#fff;font-weight:800;">Basahin ang privacy policy</a></p></div>
@@ -575,6 +588,5 @@
       <a href="mailto:714433604@qq.com">Support</a>
     </nav>
   </div></footer>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3996ce72ede546d1a1fdc03b3f7058df"}'></script><!-- End Cloudflare Web Analytics -->
-</body>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3996ce72ede546d1a1fdc03b3f7058df"}'></script><!-- End Cloudflare Web Analytics --></body>
 </html>

@@ -501,6 +501,14 @@
       .button { transition: none; }
     }
   
+
+    .download-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .download-card{display:flex;flex-direction:column}
+    .download-card p{margin-bottom:20px}
+    .download-card .button{margin-top:auto;align-self:flex-start}
+    .download-note{margin:22px 0 0;color:var(--muted);font-size:.95rem}
+    @media (max-width:920px){.download-grid{grid-template-columns:1fr}}
+
     .lang-switch{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;padding:0 0 10px;font-size:.9rem;font-weight:700}
     .lang-switch a{padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.72);text-decoration:none}
     .lang-switch a[aria-current="page"]{color:#fff;background:var(--green);border-color:var(--green)}
@@ -551,6 +559,11 @@
         <article class="price-card featured"><h3>TabNote Pro</h3><div class="price">$5 <small>एक बार का भुगतान</small></div><p>ज़्यादा ग्राहकों वाली दुकानों के लिए। मासिक शुल्क नहीं।</p><ul class="checklist"><li>असीमित ग्राहक</li><li>CSV निर्यात</li><li>मुफ़्त संस्करण की सभी सुविधाएँ</li><li>लाइसेंस कुंजी से खोलें</li><li>ब्राउज़र डेटा मिट जाए तो उसी कुंजी से फिर खोलें</li></ul><a class="button button-primary" href="https://yunyizhouid.github.io/tabnote/">खरीदने / खोलने के लिए ऐप खोलें</a></article>
       </div>
     </div></section>
+    <section id="download" aria-labelledby="download-title"><div class="wrap">
+      <div class="section-head"><h2 id="download-title">अपने डिवाइस के लिए TabNote डाउनलोड करें</h2><p>TabNote सिर्फ़ वेब ऐप नहीं है — आप इसे Android, Windows और Mac पर भी इस्तेमाल कर सकते हैं। हर संस्करण 10 ग्राहकों तक मुफ़्त है। Polar से खरीदी गई लाइसेंस कुंजी डालने पर असीमित ग्राहक और CSV निर्यात खुल जाता है। आपके खाते का डेटा आपके अपने डिवाइस में ही रहता है।</p></div>
+      <div class="download-grid"><article class="card download-card"><div class="icon" aria-hidden="true">📱</div><h3>Android (APK)</h3><p>इसे अपने फ़ोन या टैबलेट पर इंस्टॉल करें। अगर Android स्टोर के बाहर से ऐप इंस्टॉल करने की अनुमति माँगे, तो आगे बढ़ने के लिए अनुमति दें।</p><a class="button button-primary" href="https://github.com/yunyizhouId/tabnote-about/releases/download/v1.0.0/TabNote-Android.apk">डाउनलोड करें</a></article><article class="card download-card"><div class="icon" aria-hidden="true">🪟</div><h3>Windows (ZIP)</h3><p>ZIP फ़ाइल खोलकर ऐप चलाएँ। अगर SmartScreen चेतावनी आए, तो “More info” और फिर “Run anyway” चुनें।</p><a class="button button-primary" href="https://github.com/yunyizhouId/tabnote-about/releases/download/v1.0.0/TabNote-Windows.zip">डाउनलोड करें</a></article><article class="card download-card"><div class="icon" aria-hidden="true">🍎</div><h3>Mac (ZIP)</h3><p>ZIP फ़ाइल खोलें, फिर ऐप पर राइट-क्लिक (या Control-क्लिक) करके “Open” चुनें।</p><a class="button button-primary" href="https://github.com/yunyizhouId/tabnote-about/releases/download/v1.0.0/TabNote-macOS.zip">डाउनलोड करें</a></article></div>
+      <p class="download-note">मुफ़्त और सशुल्क संस्करण की सीमाएँ वेब संस्करण जैसी ही हैं। JSON बैकअप से आप अपना खाता वेब संस्करण और अपने डिवाइसों के बीच ले जा सकते हैं।</p>
+    </div></section>
     <section id="privacy" aria-labelledby="privacy-title"><div class="wrap">
       <div class="privacy-box">
         <div><h2 id="privacy-title">ग्राहकों का डेटा<br>आपके ब्राउज़र में रहता है।</h2><p>TabNote Web ग्राहकों के नाम या लेन-देन का इतिहास डेवलपर के सर्वर पर नहीं रखता। आपका खाता आपके ब्राउज़र में रहता है, और खाता बनाने की ज़रूरत नहीं है।</p><p>इसका मतलब यह भी है कि ब्राउज़र का डेटा मिटाने से खाता भी मिट जाएगा — इसलिए समय-समय पर JSON बैकअप निकालकर सुरक्षित जगह रखें।</p><p><a href="https://yunyizhouid.github.io/tabnote-privacy/" style="color:#fff;font-weight:800;">गोपनीयता नीति पढ़ें</a></p></div>
@@ -575,6 +588,5 @@
       <a href="mailto:714433604@qq.com">सहायता</a>
     </nav>
   </div></footer>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3996ce72ede546d1a1fdc03b3f7058df"}'></script><!-- End Cloudflare Web Analytics -->
-</body>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3996ce72ede546d1a1fdc03b3f7058df"}'></script><!-- End Cloudflare Web Analytics --></body>
 </html>

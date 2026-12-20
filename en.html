@@ -501,6 +501,14 @@
       .button { transition: none; }
     }
   
+
+    .download-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .download-card{display:flex;flex-direction:column}
+    .download-card p{margin-bottom:20px}
+    .download-card .button{margin-top:auto;align-self:flex-start}
+    .download-note{margin:22px 0 0;color:var(--muted);font-size:.95rem}
+    @media (max-width:920px){.download-grid{grid-template-columns:1fr}}
+
     .lang-switch{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;padding:0 0 10px;font-size:.9rem;font-weight:700}
     .lang-switch a{padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.72);text-decoration:none}
     .lang-switch a[aria-current="page"]{color:#fff;background:var(--green);border-color:var(--green)}
@@ -551,6 +559,11 @@
         <article class="price-card featured"><h3>TabNote Pro</h3><div class="price">$5 <small>one-time</small></div><p>For shops with more regulars. No monthly fee.</p><ul class="checklist"><li>Unlimited customers</li><li>CSV export</li><li>Everything in Free</li><li>Unlocked with a license key</li><li>Re-unlock with the same key if browser data is cleared</li></ul><a class="button button-primary" href="https://yunyizhouid.github.io/tabnote/">Open the app to buy / unlock</a></article>
       </div>
     </div></section>
+    <section id="download" aria-labelledby="download-title"><div class="wrap">
+      <div class="section-head"><h2 id="download-title">Download TabNote for your device</h2><p>TabNote is not just a web app — you can also use it on Android, Windows, and Mac. Every version is free for up to 10 customers. Enter the license key you bought on Polar to unlock unlimited customers and CSV export. Your ledger data stays on your own device.</p></div>
+      <div class="download-grid"><article class="card download-card"><div class="icon" aria-hidden="true">📱</div><h3>Android (APK)</h3><p>Install it on your phone or tablet. If Android asks for permission to install apps from outside the store, allow it to continue.</p><a class="button button-primary" href="https://github.com/yunyizhouId/tabnote-about/releases/download/v1.0.0/TabNote-Android.apk">Download</a></article><article class="card download-card"><div class="icon" aria-hidden="true">🪟</div><h3>Windows (ZIP)</h3><p>Unzip the file and start the app. If a SmartScreen warning appears, choose “More info”, then “Run anyway”.</p><a class="button button-primary" href="https://github.com/yunyizhouId/tabnote-about/releases/download/v1.0.0/TabNote-Windows.zip">Download</a></article><article class="card download-card"><div class="icon" aria-hidden="true">🍎</div><h3>Mac (ZIP)</h3><p>Unzip the file, then right-click (or Control-click) the app and choose “Open”.</p><a class="button button-primary" href="https://github.com/yunyizhouId/tabnote-about/releases/download/v1.0.0/TabNote-macOS.zip">Download</a></article></div>
+      <p class="download-note">Free and paid limits are the same as the web version. Use the JSON backup to move your ledger between the web version and your devices.</p>
+    </div></section>
     <section id="privacy" aria-labelledby="privacy-title"><div class="wrap">
       <div class="privacy-box">
         <div><h2 id="privacy-title">Customer data stays<br>in your browser.</h2><p>TabNote Web does not store customer names or transaction history on the developer’s server. Your ledger lives in your browser, and no account is needed.</p><p>That also means clearing browser data clears the ledger — so export a JSON backup from time to time and keep it somewhere safe.</p><p><a href="https://yunyizhouid.github.io/tabnote-privacy/" style="color:#fff;font-weight:800;">Read the privacy policy</a></p></div>
@@ -575,6 +588,5 @@
       <a href="mailto:714433604@qq.com">Support</a>
     </nav>
   </div></footer>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3996ce72ede546d1a1fdc03b3f7058df"}'></script><!-- End Cloudflare Web Analytics -->
-</body>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3996ce72ede546d1a1fdc03b3f7058df"}'></script><!-- End Cloudflare Web Analytics --></body>
 </html>

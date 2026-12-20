@@ -65,7 +65,7 @@
       {"@type":"Question","name":"顧客データはどこに保存されますか？","acceptedAnswer":{"@type":"Answer","text":"お使いのブラウザ内に保存されます。開発者のサーバーには保存されません。ブラウザのサイトデータを削除すると消えるため、JSONバックアップの書き出しをおすすめします。"}},
       {"@type":"Question","name":"無料版と有料版の違いは何ですか？","acceptedAnswer":{"@type":"Answer","text":"無料版は顧客10人までで、JSONバックアップを含む基本機能を使えます。有料版は買い切り5 USD／810 JPYで、顧客数が無制限になり、CSV書き出しも使えます。"}},
       {"@type":"Question","name":"対応している言語と地域を教えてください。","acceptedAnswer":{"@type":"Answer","text":"日本語、英語、ポルトガル語、スペイン語、タガログ語、ヒンディー語の6言語に対応しています。地域プロファイルは日本、ブラジル、スペイン語圏中南米、フィリピン、インドを用意しています。"}},
-        {"@type":"Question","name":"お客さんに明細を見せたり送ったりできますか？","acceptedAnswer":{"@type":"Answer","text":"顧客ごとの明細文をコピーして、LINEやWhatsAppなど普段の連絡手段で送れます。TabNoteから自動送信はしないので、送るタイミングと内容はお店側で確認できます。"}}
+      {"@type":"Question","name":"お客さんに明細を見せたり送ったりできますか？","acceptedAnswer":{"@type":"Answer","text":"顧客ごとの明細文をコピーして、LINEやWhatsAppなど普段の連絡手段で送れます。TabNoteから自動送信はしないので、送るタイミングと内容はお店側で確認できます。"}}
     ]
   }
   </script>
@@ -545,6 +545,14 @@
       .button { transition: none; }
     }
   
+
+    .download-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .download-card{display:flex;flex-direction:column}
+    .download-card p{margin-bottom:20px}
+    .download-card .button{margin-top:auto;align-self:flex-start}
+    .download-note{margin:22px 0 0;color:var(--muted);font-size:.95rem}
+    @media (max-width:920px){.download-grid{grid-template-columns:1fr}}
+
     .lang-switch{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;padding:0 0 10px;font-size:.9rem;font-weight:700}
     .lang-switch a{padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.72);text-decoration:none}
     .lang-switch a[aria-current="page"]{color:#fff;background:var(--green);border-color:var(--green)}
@@ -776,6 +784,11 @@
       </div>
     </section>
 
+    <section id="download" aria-labelledby="download-title"><div class="wrap">
+      <div class="section-head"><h2 id="download-title">ダウンロードして、端末でも使えます</h2><p>TabNoteはWeb版だけでなく、Android・Windows・Macでも使えます。どの版も顧客10人までは無料です。Polarで購入したライセンスキーを入力すると、顧客数が無制限になり、CSV書き出しも使えます。台帳データはお使いの端末内に保存されます。</p></div>
+      <div class="download-grid"><article class="card download-card"><div class="icon" aria-hidden="true">📱</div><h3>Android（APK）</h3><p>スマホやタブレットにインストールして使えます。ストア外からのインストール許可を求められたら、許可してから進めてください。</p><a class="button button-primary" href="https://github.com/yunyizhouId/tabnote-about/releases/download/v1.0.0/TabNote-Android.apk">ダウンロード</a></article><article class="card download-card"><div class="icon" aria-hidden="true">🪟</div><h3>Windows（ZIP）</h3><p>ZIPを展開してアプリを起動してください。SmartScreenの警告が出たら「詳細情報」→「実行」の順に選んでください。</p><a class="button button-primary" href="https://github.com/yunyizhouId/tabnote-about/releases/download/v1.0.0/TabNote-Windows.zip">ダウンロード</a></article><article class="card download-card"><div class="icon" aria-hidden="true">🍎</div><h3>Mac（ZIP）</h3><p>ZIPを展開し、アプリを右クリック（Controlキーを押しながらクリック）して「開く」を選んでください。</p><a class="button button-primary" href="https://github.com/yunyizhouId/tabnote-about/releases/download/v1.0.0/TabNote-macOS.zip">ダウンロード</a></article></div>
+      <p class="download-note">無料版・有料版の違いはWeb版と同じです。JSONバックアップを使えば、Web版と各端末版のあいだで台帳を持ち運べます。</p>
+    </div></section>
     <section id="privacy" aria-labelledby="privacy-title">
       <div class="wrap">
         <div class="privacy-box">
@@ -898,6 +911,5 @@
       </nav>
     </div>
   </footer>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3996ce72ede546d1a1fdc03b3f7058df"}'></script><!-- End Cloudflare Web Analytics -->
-</body>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3996ce72ede546d1a1fdc03b3f7058df"}'></script><!-- End Cloudflare Web Analytics --></body>
 </html>
