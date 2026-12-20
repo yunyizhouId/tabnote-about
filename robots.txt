@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yunyizhouid.github.io/tabnote-about/sitemap.xml
+Sitemap: https://tabnote.pages.dev/sitemap.xml
