@@ -3,224 +3,224 @@
   <url>
     <loc>https://tabnote.pages.dev/</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/en.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/pt.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/es.html"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/fil.html"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/hi.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/zh.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/zh-tw.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/en.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/pt"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/es"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/fil"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/hi"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/en"/>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://tabnote.pages.dev/en.html</loc>
+    <loc>https://tabnote.pages.dev/en</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/en.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/pt.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/es.html"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/fil.html"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/hi.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/zh.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/zh-tw.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/en.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/pt"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/es"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/fil"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/hi"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/en"/>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://tabnote.pages.dev/pt.html</loc>
+    <loc>https://tabnote.pages.dev/pt</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/en.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/pt.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/es.html"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/fil.html"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/hi.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/zh.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/zh-tw.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/en.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/pt"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/es"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/fil"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/hi"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/en"/>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://tabnote.pages.dev/es.html</loc>
+    <loc>https://tabnote.pages.dev/es</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/en.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/pt.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/es.html"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/fil.html"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/hi.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/zh.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/zh-tw.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/en.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/pt"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/es"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/fil"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/hi"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/en"/>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://tabnote.pages.dev/fil.html</loc>
+    <loc>https://tabnote.pages.dev/fil</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/en.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/pt.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/es.html"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/fil.html"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/hi.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/zh.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/zh-tw.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/en.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/pt"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/es"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/fil"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/hi"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/en"/>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://tabnote.pages.dev/hi.html</loc>
+    <loc>https://tabnote.pages.dev/hi</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/en.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/pt.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/es.html"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/fil.html"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/hi.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/zh.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/zh-tw.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/en.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/pt"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/es"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/fil"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/hi"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/en"/>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://tabnote.pages.dev/guide-ja.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/guide-ja.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/guide-en.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/guide-pt.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/guide-es.html"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/guide-fil.html"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/guide-hi.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/guide-zh.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/guide-zh-tw.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/guide-en.html"/>
+    <loc>https://tabnote.pages.dev/guide-ja</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/guide-ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/guide-en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/guide-pt"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/guide-es"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/guide-fil"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/guide-hi"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/guide-zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/guide-zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/guide-en"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tabnote.pages.dev/guide-en.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/guide-ja.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/guide-en.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/guide-pt.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/guide-es.html"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/guide-fil.html"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/guide-hi.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/guide-zh.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/guide-zh-tw.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/guide-en.html"/>
+    <loc>https://tabnote.pages.dev/guide-en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/guide-ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/guide-en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/guide-pt"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/guide-es"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/guide-fil"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/guide-hi"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/guide-zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/guide-zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/guide-en"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tabnote.pages.dev/guide-pt.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/guide-ja.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/guide-en.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/guide-pt.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/guide-es.html"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/guide-fil.html"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/guide-hi.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/guide-zh.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/guide-zh-tw.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/guide-en.html"/>
+    <loc>https://tabnote.pages.dev/guide-pt</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/guide-ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/guide-en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/guide-pt"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/guide-es"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/guide-fil"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/guide-hi"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/guide-zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/guide-zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/guide-en"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tabnote.pages.dev/guide-es.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/guide-ja.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/guide-en.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/guide-pt.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/guide-es.html"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/guide-fil.html"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/guide-hi.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/guide-zh.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/guide-zh-tw.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/guide-en.html"/>
+    <loc>https://tabnote.pages.dev/guide-es</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/guide-ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/guide-en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/guide-pt"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/guide-es"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/guide-fil"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/guide-hi"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/guide-zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/guide-zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/guide-en"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tabnote.pages.dev/guide-fil.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/guide-ja.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/guide-en.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/guide-pt.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/guide-es.html"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/guide-fil.html"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/guide-hi.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/guide-zh.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/guide-zh-tw.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/guide-en.html"/>
+    <loc>https://tabnote.pages.dev/guide-fil</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/guide-ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/guide-en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/guide-pt"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/guide-es"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/guide-fil"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/guide-hi"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/guide-zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/guide-zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/guide-en"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tabnote.pages.dev/guide-hi.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/guide-ja.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/guide-en.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/guide-pt.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/guide-es.html"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/guide-fil.html"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/guide-hi.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/guide-zh.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/guide-zh-tw.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/guide-en.html"/>
+    <loc>https://tabnote.pages.dev/guide-hi</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/guide-ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/guide-en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/guide-pt"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/guide-es"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/guide-fil"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/guide-hi"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/guide-zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/guide-zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/guide-en"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tabnote.pages.dev/zh.html</loc>
+    <loc>https://tabnote.pages.dev/zh</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/en.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/pt.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/es.html"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/fil.html"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/hi.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/zh.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/zh-tw.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/en.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/pt"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/es"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/fil"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/hi"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/en"/>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://tabnote.pages.dev/guide-zh.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/guide-ja.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/guide-en.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/guide-pt.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/guide-es.html"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/guide-fil.html"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/guide-hi.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/guide-zh.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/guide-zh-tw.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/guide-en.html"/>
+    <loc>https://tabnote.pages.dev/guide-zh</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/guide-ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/guide-en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/guide-pt"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/guide-es"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/guide-fil"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/guide-hi"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/guide-zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/guide-zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/guide-en"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tabnote.pages.dev/zh-tw.html</loc>
+    <loc>https://tabnote.pages.dev/zh-tw</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/en.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/pt.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/es.html"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/fil.html"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/hi.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/zh.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/zh-tw.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/en.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/pt"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/es"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/fil"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/hi"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/en"/>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://tabnote.pages.dev/guide-zh-tw.html</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/guide-ja.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/guide-en.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/guide-pt.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/guide-es.html"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/guide-fil.html"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/guide-hi.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/guide-zh.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/guide-zh-tw.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/guide-en.html"/>
+    <loc>https://tabnote.pages.dev/guide-zh-tw</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tabnote.pages.dev/guide-ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tabnote.pages.dev/guide-en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://tabnote.pages.dev/guide-pt"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tabnote.pages.dev/guide-es"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://tabnote.pages.dev/guide-fil"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tabnote.pages.dev/guide-hi"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tabnote.pages.dev/guide-zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tabnote.pages.dev/guide-zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tabnote.pages.dev/guide-en"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
